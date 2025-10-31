@@ -1,0 +1,51 @@
+borrower_id,latitude,longitude,region,city,address
+1,40.7128,-74.0060,North,New York,123 Main St
+2,34.0522,-118.2437,West,Los Angeles,456 Oak Ave
+3,41.8781,-87.6298,Midwest,Chicago,789 Pine St
+4,29.7604,-95.3698,South,Houston,321 Elm St
+5,33.4484,-112.0740,West,Phoenix,654 Maple Ave
+6,39.7392,-104.9903,West,Denver,987 Cedar St
+7,25.7617,-80.1918,South,Miami,147 Birch St
+8,47.6062,-122.3321,West,Seattle,258 Spruce Ave
+9,32.7767,-96.7970,South,Dallas,369 Willow St
+10,42.3601,-71.0589,North,Boston,741 Poplar Ave
+11,35.2271,-80.8431,South,Charlotte,852 Ash St
+12,36.1622,-86.7816,South,Nashville,963 Hickory Ave
+13,39.2904,-76.6122,South,Baltimore,147 Dogwood St
+14,44.9778,-93.2650,Midwest,Minneapolis,258 Sycamore Ave
+15,38.6270,-90.1994,Midwest,St. Louis,369 Magnolia St
+16,40.4406,-79.9959,North,Pittsburgh,741 Redwood Ave
+17,33.7490,-84.3880,South,Atlanta,852 Pine St
+18,37.7749,-122.4194,West,San Francisco,963 Oak Ave
+19,39.9526,-75.1652,North,Philadelphia,147 Maple St
+20,32.7157,-117.1611,West,San Diego,258 Elm Ave
+21,41.2565,-95.9345,Midwest,Omaha,369 Cedar St
+22,35.4676,-97.5164,South,Oklahoma City,741 Birch Ave
+23,39.1001,-84.5120,Midwest,Cincinnati,852 Willow St
+24,40.2338,-111.6585,West,Salt Lake City,963 Spruce Ave
+25,30.2672,-97.7431,South,Austin,147 Poplar St
+26,47.2529,-122.4443,West,Tacoma,258 Ash Ave
+27,39.1638,-75.5246,South,Dover,369 Dogwood St
+28,41.4993,-81.6944,Midwest,Cleveland,741 Sycamore Ave
+29,42.3314,-83.0458,Midwest,Detroit,852 Magnolia St
+30,38.9072,-77.0369,South,Washington,963 Redwood Ave
+31,35.2271,-80.8431,South,Charlotte,147 Pine St
+32,36.1622,-86.7816,South,Nashville,258 Oak Ave
+33,39.2904,-76.6122,South,Baltimore,369 Maple St
+34,44.9778,-93.2650,Midwest,Minneapolis,741 Elm Ave
+35,38.6270,-90.1994,Midwest,St. Louis,852 Cedar St
+36,40.4406,-79.9959,North,Pittsburgh,963 Birch Ave
+37,33.7490,-84.3880,South,Atlanta,147 Willow St
+38,37.7749,-122.4194,West,San Francisco,258 Spruce Ave
+39,39.9526,-75.1652,North,Philadelphia,369 Poplar St
+40,32.7157,-117.1611,West,San Diego,741 Ash Ave
+41,41.2565,-95.9345,Midwest,Omaha,852 Dogwood St
+42,35.4676,-97.5164,South,Oklahoma City,963 Sycamore Ave
+43,39.1001,-84.5120,Midwest,Cincinnati,147 Magnolia St
+44,40.2338,-111.6585,West,Salt Lake City,258 Redwood Ave
+45,30.2672,-97.7431,South,Austin,369 Pine St
+46,47.2529,-122.4443,West,Tacoma,741 Oak Ave
+47,39.1638,-75.5246,South,Dover,852 Maple St
+48,41.4993,-81.6944,Midwest,Cleveland,963 Elm Ave
+49,42.3314,-83.0458,Midwest,Detroit,147 Cedar St
+50,38.9072,-77.0369,South,Washington,258 Birch Ave

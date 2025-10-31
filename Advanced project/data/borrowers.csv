@@ -1,0 +1,51 @@
+borrower_id,age,gender,income,credit_score,employment_years,education,marital_status,risk_score
+1,28,Female,45000,720,3,Bachelor,Married,Low
+2,35,Male,62000,680,8,Master,Married,Medium
+3,42,Female,38000,650,12,High School,Divorced,High
+4,29,Male,55000,750,4,Bachelor,Single,Low
+5,51,Female,48000,620,15,High School,Married,Medium
+6,33,Male,67000,710,6,Master,Married,Low
+7,26,Female,32000,640,2,Bachelor,Single,High
+8,38,Male,58000,690,10,High School,Married,Medium
+9,45,Female,52000,660,18,Master,Married,Medium
+10,31,Male,49000,730,5,Bachelor,Married,Low
+11,29,Female,41000,680,3,High School,Single,Medium
+12,36,Male,61000,700,7,Master,Married,Low
+13,44,Female,44000,630,14,High School,Divorced,High
+14,27,Male,36000,650,2,Bachelor,Single,High
+15,39,Female,59000,720,11,Master,Married,Low
+16,32,Male,53000,680,6,Bachelor,Married,Medium
+17,25,Female,28000,600,1,High School,Single,High
+18,41,Male,64000,710,13,Master,Married,Low
+19,37,Female,47000,650,9,High School,Married,Medium
+20,30,Male,51000,740,4,Bachelor,Married,Low
+21,34,Female,43000,670,7,High School,Divorced,Medium
+22,28,Male,39000,640,3,Bachelor,Single,High
+23,46,Female,56000,690,16,Master,Married,Medium
+24,33,Male,60000,720,8,Master,Married,Low
+25,29,Female,35000,620,2,High School,Single,High
+26,40,Male,63000,700,12,Master,Married,Low
+27,35,Female,50000,680,10,High School,Married,Medium
+28,31,Male,46000,650,5,Bachelor,Married,Medium
+29,26,Female,30000,600,1,High School,Single,High
+30,43,Male,66000,730,15,Master,Married,Low
+31,32,Female,42000,660,6,High School,Married,Medium
+32,29,Male,48000,690,4,Bachelor,Married,Medium
+33,38,Female,54000,710,9,Master,Married,Low
+34,27,Male,34000,630,2,Bachelor,Single,High
+35,36,Female,57000,700,11,Master,Married,Low
+36,30,Male,50000,680,5,Bachelor,Married,Medium
+37,45,Female,48000,650,17,High School,Divorced,Medium
+38,33,Male,61000,720,7,Master,Married,Low
+39,28,Female,37000,640,3,High School,Single,High
+40,41,Male,65000,710,13,Master,Married,Low
+41,34,Female,49000,680,8,High School,Married,Medium
+42,31,Male,52000,700,6,Bachelor,Married,Low
+43,29,Female,38000,650,3,High School,Single,Medium
+44,37,Male,58000,690,10,Master,Married,Medium
+45,26,Female,32000,610,1,Bachelor,Single,High
+46,39,Male,62000,730,12,Master,Married,Low
+47,35,Female,51000,680,9,High School,Married,Medium
+48,32,Male,47000,660,6,Bachelor,Married,Medium
+49,30,Female,44000,670,4,High School,Married,Medium
+50,42,Male,64000,720,14,Master,Married,Low
